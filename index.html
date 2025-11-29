@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyanka Issrani — Portfolio</title>
+
+  <style>
+    /* ===== BODY & BASE STYLES ===== */
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #fff0f5 0%, #d0f0fd 50%, #e6fff7 100%); /* pastel background only */
+      color: #0b1220; /* dark text for readability */
+      line-height: 1.5;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    /* ===== NAV ===== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      background: rgba(255, 255, 255, 0.7); /* slightly transparent header to show background */
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+    }
+
+    .brand {
+      font-weight: 700;
+      color: #0b1220; /* dark brand text */
+      font-size: 1.3rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #0b1220; /* dark links */
+      font-weight: 600;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 350px;
+      gap: 2rem;
+      align-items: center;
+      padding: 3rem 0;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      margin: 0;
+      color: #0b1220; /* dark heading */
+    }
+
+    .tagline {
+      color: #0b1220; /* dark tagline */
+      font-weight: 700;
+      margin: 0.4rem 0;
+    }
+
+    .lead {
+      color: #0b1220;
+      margin: 0.6rem 0 1.4rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.2rem;
+      border-radius: 10px;
+      background: #0b1220; /* dark button */
+      color: white;
+      text-decoration: none;
+      margin-right: 0.6rem;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #334155;
+    }
+
+    .btn.ghost {
+      background: transparent;
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      color: #0b1220;
+    }
+
+    .headshot {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 16px;
+      object-fit: cover;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ===== SECTIONS ===== */
+    .section {
+      padding: 3rem 0;
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+      color: #0b1220;
+    }
+
+    /* ===== ABOUT ===== */
+    .edu-exp {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .edu-exp h3 {
+      margin-bottom: 0.4rem;
+      color: #0b1220;
+    }
+
+    .edu-exp ul li {
+      color: #0b1220;
+    }
+
+    /* ===== PROJECT CARDS ===== */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.8); /* semi-transparent white card to show background */
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 0.5rem;
+    }
+
+    .card h3, .card p {
+      color: #0b1220;
+    }
+
+    /* ===== SKILLS ===== */
+    .skills-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      padding: 0;
+    }
+
+    .skills-list li {
+      background: rgba(255, 255, 255, 0.5); /* soft white background */
+      padding: 0.5rem 0.8rem;
+      border-radius: 10px;
+      color: #0b1220; /* dark text */
+      font-weight: 600;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-list {
+      list-style: none;
+      padding: 0;
+      margin-top: 1rem;
+    }
+
+    .contact-list li {
+      margin-bottom: 0.3rem;
+      color: #0b1220;
+    }
+
+    .contact-list a {
+      color: #0b1220;
+      text-decoration: none;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== FOOTER ===== */
+    .site-footer {
+      text-align: center;
+      padding: 1rem;
+      border-top: 1px solid rgba(0, 0, 0, 0.05);
+      color: #0b1220;
+      background: transparent;
+    }
+
+    /* ===== MOBILE ===== */
+    @media(max-width:900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-right {
+        order: -1;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <div class="brand">Priyanka Issrani</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" class="hero container">
+      <div class="hero-left">
+        <h1>Priyanka Issrani</h1>
+        <p class="tagline">Data Analyst | Business Analyst | Product Manager | Associate Consultant — Turning Data Into Decisions</p>
+        <p class="lead">
+          Results-driven analytics professional skilled in SQL, Python, Tableau and machine learning.
+          I build dashboards and insights that power business decisions.
+        </p>
+        <p class="cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn ghost" href="mailto:priyankaissrani3@gmail.com">Contact Me</a>
+        </p>
+      </div>
+
+      <div class="hero-right">
+        <img src="https://i.postimg.cc/T2Ffk0m2/Portfolio-pic.jpg" alt="Priyanka Issrani Profile Picture" class="headshot" />
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <h2>About</h2>
+      <p>
+        I am a results-driven Data & Business Analytics professional with experience in dashboarding,
+        forecasting, and data-driven marketing analyses. Currently pursuing PGDM in Business Analytics (PIBM)
+        and experienced in Python, Problem Solving, Root Cause Analysis, SQL & Tableau.
+      </p>
+
+      <div class="edu-exp">
+        <div>
+          <h3>Education</h3>
+          <ul>
+            <li>PGDM – Business Analytics (PIBM, 2024–2026)</li>
+            <li>Summer Program – Business, AI & ML (IIM Udaipur, 2024)</li>
+            <li>BBA (PSIT College, 2019-2022)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Experience</h3>
+          <ul>
+            <li>Data Analyst Intern — Paterson Securities (Jan 2025 – Mar 2025)</li>
+            <li>Event Coordinator — ISDSI Global (Dec 2024 – Jan 2025)</li>
+            <li>Associate Recruiter — Artech Infosystems (Feb 2022 – Jul 2023)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <h2>Selected Projects</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1648091855110-77a1c3dead63?crop=entropy&cs=srgb&fm=jpg&q=85" alt="Walmart Forecasting" />
+          <h3>Walmart Sales Forecasting</h3>
+          <p>SARIMA, Prophet & XGBoost; SARIMA performed best. Forecasts for weekly sales.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1557562645-4eee56b29bc1?crop=entropy&cs=srgb&fm=jpg&q=85" alt="Marketing ML" />
+          <h3>Traditional vs ML Marketing</h3>
+          <p>Random Forest achieving 95% accuracy; customer pattern insights.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1662947368770-7cf87e565cdd?crop=entropy&cs=srgb&fm=jpg&q=85" alt="Amazon Sentiment" />
+          <h3>Amazon Sentiment Analysis</h3>
+          <p>Word clouds, sentiment charts, customer behavior insights.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1727132526965-0acb12dff4d4?crop=entropy&cs=srgb&fm=jpg&q=85" alt="Snapdragon Analysis" />
+          <h3>Snapdragon Processor Analysis</h3>
+          <p>Survey data, ML models, Tableau dashboards.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <h2>Skills & Services</h2>
+
+      <ul class="skills-list">
+        <li>SQL • Python (Pandas, NumPy)</li>
+        <li>Tableau • Data Visualization</li>
+        <li>Problem Solving</li>
+        <li>Root Cause Analysis</li>
+        <li>Product Management</li>
+        <li>Time Series Forecasting</li>
+        <li>ML Models • Predictive Analytics</li>
+        <li>Data Cleaning • EDA</li>
+      </ul>
+
+      <p class="services">
+        Services: Data Analytics | Problem Solving | Root Cause Analysis | Agile | Dashboard Development | Predictive Modeling | Statistical Analysis
+      </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <p>Feel free to reach out for opportunities or collaborations.</p>
+
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:priyankaissrani3@gmail.com">priyankaissrani3@gmail.com</a></li>
+        <li>Phone: 7007680492</li>
+        <li>Location: Pune, Maharashtra</li>
+        <li>LinkedIn: <a href="https://linkedin.com/in/priyanka-issrani-b721151ab" target="_blank">View Profile</a></li>
+        <li>GitHub: <a href="https://github.com/PriyankaIssrani" target="_blank">github.com/PriyankaIssrani</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Priyanka Issrani • Data & Business Analytics</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
